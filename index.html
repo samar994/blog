@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Basics Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Web Basics Blog</h1>
+        <p>Learn HTML and CSS, one step at a time</p>
+    </header>
+
+    <nav>
+        <a href="#intro">About</a>
+        <a href="#html">HTML</a>
+        <a href="#tags">Tags</a>
+        <a href="#semantic">Semantic</a>
+        <a href="#css">CSS</a>
+        <a href="#selectors">Selectors</a>
+        <a href="#box-model">Box Model</a>
+    </nav>
+
+    <main>
+
+        <section class="intro" id="intro">
+            <h2>Welcome!</h2>
+            <p>
+                This is a simple blog about building web pages with
+                <strong>HTML</strong> (structure) and <strong>CSS</strong> (style).
+            </p>
+        </section>
+
+        <article id="html">
+            <span class="tag tag-html">HTML</span>
+            <h2>What is HTML?</h2>
+            <p>
+                HTML structures web pages using tags for headings, paragraphs,
+                links, and images.
+            </p>
+            
+        </article>
+
+        <article id="tags">
+            <span class="tag tag-html">HTML</span>
+            <h2>Essential HTML Tags</h2>
+            <p>Common tags you'll use every day:</p>
+            <ul>
+                <li><code>&lt;h1&gt;</code> — headings</li>
+                <li><code>&lt;p&gt;</code> — paragraphs</li>
+                <li><code>&lt;a&gt;</code> — links</li>
+                <li><code>&lt;img&gt;</code> — images</li>
+                <li><code>&lt;ul&gt;</code> — lists</li>
+            </ul>
+            
+        </article>
+
+        <article id="semantic">
+            <span class="tag tag-html">HTML</span>
+            <h2>Semantic HTML</h2>
+            <p>
+                Semantic tags describe what content <em>means</em>, not just how it looks.
+                This blog uses <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+                <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code>.
+            </p>
+        </article>
+
+        <article id="css">
+            <span class="tag tag-css">CSS</span>
+            <h2>What is CSS?</h2>
+            <p>CSS controls colors, fonts, and spacing. Link it in your HTML head:</p>
+            
+        </article>
+
+        <article id="selectors">
+            <span class="tag tag-css">CSS</span>
+            <h2>CSS Selectors</h2>
+            <p>Selectors tell CSS which elements to style:</p>
+            <ul>
+                <li><code>p { }</code> — all paragraphs</li>
+                <li><code>.tag { }</code> — elements with a class</li>
+                <li><code>#intro { }</code> — one element by id</li>
+            </ul>
+            
+        </article>
+
+        <article id="box-model">
+            <span class="tag tag-css">CSS</span>
+            <h2>The Box Model</h2>
+            <p>
+              In web design, think of every single HTML element as a rectangular box. The CSS Box Model is the set of rules that governs how the size of these boxes is calculated and how they interact with each other.
+            </p>
+            
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Basics Blog. Built with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
